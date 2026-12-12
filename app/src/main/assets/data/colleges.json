@@ -1,0 +1,98 @@
+{
+  "_comment": "SAMPLE DATA. Replace with real fees from each college's official fee structure.",
+  "colleges": [
+    {
+      "id": "sample-001",
+      "name": "SAMPLE College 1 (Engineering & Technology)",
+      "state": "Punjab",
+      "courses": [
+        {
+          "name": "B.Tech Computer Science",
+          "tuitionFee": 100000,
+          "examFee": 5000,
+          "otherFees": 10000,
+          "hostelFee": 60000,
+          "lastVerified": "2026-12-01"
+        },
+        {
+          "name": "B.Tech Mechanical Engineering",
+          "tuitionFee": 95000,
+          "examFee": 5000,
+          "otherFees": 8000,
+          "hostelFee": 60000,
+          "lastVerified": "2026-12-01"
+        },
+        {
+          "name": "B.Tech Electronics & Comm",
+          "tuitionFee": 98000,
+          "examFee": 5000,
+          "otherFees": 9000,
+          "hostelFee": 60000,
+          "lastVerified": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "sample-002",
+      "name": "SAMPLE College 2 (Arts & Science)",
+      "state": "Delhi",
+      "courses": [
+        {
+          "name": "B.Sc Information Technology",
+          "tuitionFee": 50000,
+          "examFee": 3000,
+          "otherFees": 5000,
+          "hostelFee": 45000,
+          "lastVerified": "2026-11-15"
+        },
+        {
+          "name": "B.Com Honours",
+          "tuitionFee": 40000,
+          "examFee": 2500,
+          "otherFees": 4000,
+          "hostelFee": 45000,
+          "lastVerified": "2026-11-15"
+        },
+        {
+          "name": "B.A. Economics",
+          "tuitionFee": 35000,
+          "examFee": 2500,
+          "otherFees": 3500,
+          "hostelFee": 45000,
+          "lastVerified": "2026-11-15"
+        }
+      ]
+    },
+    {
+      "id": "sample-003",
+      "name": "SAMPLE College 3 (Commerce & Management)",
+      "state": "Maharashtra",
+      "courses": [
+        {
+          "name": "Bachelor of Business Administration (BBA)",
+          "tuitionFee": 75000,
+          "examFee": 4000,
+          "otherFees": 8000,
+          "hostelFee": 55000,
+          "lastVerified": "2026-10-20"
+        },
+        {
+          "name": "Bachelor of Computer Applications (BCA)",
+          "tuitionFee": 70000,
+          "examFee": 4000,
+          "otherFees": 7000,
+          "hostelFee": 55000,
+          "lastVerified": "2026-10-20"
+        },
+        {
+          "name": "Master of Business Administration (MBA)",
+          "tuitionFee": 150000,
+          "examFee": 8000,
+          "otherFees": 15000,
+          "hostelFee": 70000,
+          "lastVerified": "2026-10-20"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "schemes": [
+    {
+      "id": "csss-mhrd",
+      "name": "Central Sector Scheme of Scholarships for College and University Students (CSSS)",
+      "provider": "Department of Higher Education, Ministry of Education, Govt. of India",
+      "description": "A national merit-cum-means scholarship for meritorious college students from low-income families whose parents' gross annual income does not exceed ₹4,50,000.",
+      "youtubeId": "",
+      "officialUrl": "https://scholarships.gov.in",
+      "applicationSteps": [
+        "Register on the official National Scholarship Portal (NSP) with Aadhaar and academic credentials.",
+        "Upload Class 12 marksheet, income certificate from tehsildar/competent authority, and college admission bonafide.",
+        "Submit the application for Institute-level Nodal Officer verification.",
+        "Track status through NSP portal until sanction and Direct Benefit Transfer (DBT) credit."
+      ],
+      "amount": 12000
+    },
+    {
+      "id": "aicte-pragati",
+      "name": "AICTE Pragati Scholarship Scheme for Girl Students",
+      "provider": "All India Council for Technical Education (AICTE)",
+      "description": "Financial assistance of ₹50,000 per annum to encourage girl students pursuing technical degrees or diplomas in AICTE approved institutions.",
+      "youtubeId": "",
+      "officialUrl": "https://www.aicte-india.org",
+      "applicationSteps": [
+        "Create an account on the National Scholarship Portal under AICTE schemes.",
+        "Fill in student particulars and attach valid admission proof into an AICTE-approved degree/diploma.",
+        "Upload family income certificate (must be below ₹8,00,000/annum) and single/girl child affidavit.",
+        "Submit to college for scrutiny and AICTE central approval."
+      ],
+      "amount": 50000
+    },
+    {
+      "id": "post-matric-sc",
+      "name": "Post-Matric Scholarship for SC Students",
+      "provider": "Ministry of Social Justice and Empowerment, Govt. of India",
+      "description": "Centrally sponsored scheme providing complete academic fee support and maintenance allowance to Scheduled Caste students.",
+      "youtubeId": "",
+      "officialUrl": "https://scholarships.gov.in",
+      "applicationSteps": [
+        "Login to State Scholarship Portal or National Scholarship Portal (NSP).",
+        "Provide digital caste certificate, annual income certificate (below ₹2.5 Lakhs), and college fee receipt.",
+        "Complete biometric/Aadhaar-based eKYC.",
+        "Institution approves the claim and funds are transferred via DBT."
+      ],
+      "amount": 45000
+    },
+    {
+      "id": "post-matric-st",
+      "name": "Post-Matric Scholarship for ST Students",
+      "provider": "Ministry of Tribal Affairs, Govt. of India",
+      "description": "Financial grant covering compulsory non-refundable college fees and living allowance for Scheduled Tribe students pursuing higher education.",
+      "youtubeId": "",
+      "officialUrl": "https://scholarships.gov.in",
+      "applicationSteps": [
+        "Register on NSP or the state tribal welfare portal with valid tribal identity.",
+        "Submit authorized revenue officer income certificate and fee structure certificate.",
+        "College verification followed by State Tribal Welfare Department sanction.",
+        "Direct transfer of academic fee to student's bank account."
+      ],
+      "amount": 45000
+    },
+    {
+      "id": "aicte-saksham",
+      "name": "AICTE Saksham Scholarship Scheme for Specially Abled Students",
+      "provider": "All India Council for Technical Education (AICTE)",
+      "description": "Annual grant of ₹50,000 for specially abled students having not less than 40% disability pursuing recognized technical courses.",
+      "youtubeId": "",
+      "officialUrl": "https://www.aicte-india.org",
+      "applicationSteps": [
+        "Apply on NSP under AICTE Schemes selecting Saksham Scheme.",
+        "Upload verified UDID card or government hospital disability certificate (minimum 40%).",
+        "Upload college enrollment verification and annual family income certificate (< ₹8 Lakhs).",
+        "Institute approves application online for DBT disbursement."
+      ],
+      "amount": 50000
+    },
+    {
+      "id": "pmss-ksb",
+      "name": "Prime Minister's Scholarship Scheme (PMSS) for Wards of Ex-Servicemen",
+      "provider": "Kendriya Sainik Board (KSB), Ministry of Defence",
+      "description": "Educational assistance encouraging higher technical and professional education for dependent children and widows of Ex-Servicemen/Ex-Coast Guard personnel.",
+      "youtubeId": "",
+      "officialUrl": "https://ksb.gov.in",
+      "applicationSteps": [
+        "Apply online through the Kendriya Sainik Board (KSB) official portal (ksb.gov.in).",
+        "Upload ESM discharge certificate/book, PPO, and Bonafide Certificate from Head of Institution.",
+        "Attach marksheet verifying 60% or above in minimum entry qualification.",
+        "Zila Sainik Board (ZSB) and Rajya Sainik Board (RSB) verify credentials before sanction."
+      ],
+      "amount": 30000
+    },
+    {
+      "id": "minority-merit-means",
+      "name": "Post-Matric Scholarship Scheme for Minorities",
+      "provider": "Ministry of Minority Affairs, Govt. of India",
+      "description": "Scholarship scheme for meritorious students belonging to notified minority communities (Muslim, Christian, Sikh, Buddhist, Jain, Parsi) with annual family income up to ₹2,00,000.",
+      "youtubeId": "",
+      "officialUrl": "https://scholarships.gov.in",
+      "applicationSteps": [
+        "Register on the National Scholarship Portal under Ministry of Minority Affairs.",
+        "Upload self-declaration of community, parental income certificate, and previous year marksheet (>=50%).",
+        "Submit college bonafide and fee structure details.",
+        "Nodal officer and State Minority Welfare department online verification."
+      ],
+      "amount": 15000
+    }
+  ]
+}

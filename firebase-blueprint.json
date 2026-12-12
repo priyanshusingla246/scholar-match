@@ -1,0 +1,43 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "User profile information",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "The Firebase Auth user ID" },
+        "email": { "type": "string", "format": "email", "description": "The user email address" },
+        "displayName": { "type": "string", "description": "The user display name" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Creation timestamp via serverTimestamp" },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Last update timestamp via serverTimestamp" }
+      },
+      "required": ["userId", "email", "createdAt", "updatedAt"]
+    },
+    "SchemeHistory": {
+      "title": "SchemeHistory",
+      "description": "Explored scholarship scheme history entry",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "The owner user ID" },
+        "schemeId": { "type": "string", "description": "Identifier of the scholarship scheme" },
+        "schemeName": { "type": "string", "description": "Verified name of the scholarship scheme" },
+        "provider": { "type": "string", "description": "Provider of the scholarship scheme" },
+        "estimatedSavings": { "type": "integer", "description": "Estimated scholarship amount or savings" },
+        "openedAt": { "type": "string", "format": "date-time", "description": "When the scheme was explored" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Record creation timestamp" },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Record update timestamp" }
+      },
+      "required": ["userId", "schemeId", "schemeName", "provider", "estimatedSavings", "openedAt", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Stores user profile information"
+    },
+    "/users/{userId}/history/{schemeId}": {
+      "schema": { "$ref": "#/entities/SchemeHistory" },
+      "description": "Stores user explored scholarship history entries"
+    }
+  }
+}
